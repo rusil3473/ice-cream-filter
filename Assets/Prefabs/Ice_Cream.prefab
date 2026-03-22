@@ -1,0 +1,396 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3151502714928156645
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5772900554207471628}
+  m_Layer: 0
+  m_Name: Ice_Cream
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5772900554207471628
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3151502714928156645}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3879506962854332931}
+  - {fileID: 7740493440941789292}
+  - {fileID: 8020438588778321036}
+  - {fileID: 8985893926780584760}
+  - {fileID: 4506448075765556773}
+  m_Father: {fileID: 0}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &3628914463382121960
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5772900554207471628}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_RootOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c3068de9752eb4d4886b685b96e1fa9a, type: 2}
+    - target: {fileID: -7635826562936255635, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: -3033667219593020291, guid: 52087f8883749b647b878f64681f31da, type: 3}
+    - target: {fileID: 919132149155446097, guid: 52087f8883749b647b878f64681f31da, type: 3}
+      propertyPath: m_Name
+      value: Ice_Cream_Cone
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52087f8883749b647b878f64681f31da, type: 3}
+--- !u!4 &3879506962854332931 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 52087f8883749b647b878f64681f31da, type: 3}
+  m_PrefabInstance: {fileID: 3628914463382121960}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4107467421013688782
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5772900554207471628}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_RootOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0302
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f419a3adcf7ad0842a4eda32c043b6fe, type: 2}
+    - target: {fileID: 919132149155446097, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Name
+      value: Ice_Cream_Scoop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+--- !u!4 &4506448075765556773 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+  m_PrefabInstance: {fileID: 4107467421013688782}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7549417374366757735
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5772900554207471628}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_RootOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5ccb95223e2f2fb4587bd194948fb75d, type: 2}
+    - target: {fileID: 919132149155446097, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Name
+      value: Ice_Cream_Scoop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+--- !u!4 &8020438588778321036 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+  m_PrefabInstance: {fileID: 7549417374366757735}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7845684772342790023
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5772900554207471628}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_RootOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0025
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f5805dae9b19ad5458e7484fa8d3c19c, type: 2}
+    - target: {fileID: 919132149155446097, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Name
+      value: Ice_Cream_Scoop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+--- !u!4 &7740493440941789292 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+  m_PrefabInstance: {fileID: 7845684772342790023}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8880807746247959763
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5772900554207471628}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_RootOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.0641
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.017
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0325
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.68784815
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7258547
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -93.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5ca7753b2c57f61449744e78a594d8f6, type: 2}
+    - target: {fileID: 919132149155446097, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+      propertyPath: m_Name
+      value: Ice_Cream_Scoop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+--- !u!4 &8985893926780584760 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 52327f8b93f04be45b1cb6278e695b87, type: 3}
+  m_PrefabInstance: {fileID: 8880807746247959763}
+  m_PrefabAsset: {fileID: 0}
